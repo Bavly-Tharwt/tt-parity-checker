@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It determines wether a six data bits contain an even or odd nuber of 1s using XOR/XNOR gates.
 
 ## How to test
 
-Explain how to use your project
+Set EVEN = 1 and ODD = 0. The corresponding output is HIGH when the number of 1s is even or odd.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+You will need 2 leds to see the output either even or odd.
